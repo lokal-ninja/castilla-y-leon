@@ -1,6 +1,6 @@
 ---
 title: Briviesca
 url: /briviesca/
-latitude: 42.563
-longitude: -3.316
+latitude: 42.552
+longitude: -3.325
 ---
