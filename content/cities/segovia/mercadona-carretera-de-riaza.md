@@ -1,5 +1,5 @@
 ---
 title: "Mercadona"
-url: /salamanca/mercadona-2/
+url: /segovia/mercadona-carretera-de-riaza/
 shop: supermercado
 ---

@@ -1,5 +1,5 @@
 ---
-title: "ALE-HOP"
+title: "Ale-Hop"
 url: /salamanca/ale-hop/
 shop: regalo
 ---
