@@ -7,6 +7,6 @@ city: Navaluenga
 street: Calle de la Concepción
 housenumber: "9"
 phone: ""
-opening_hours: 'Horario de Verano: Lunes a sábados:09:00-14:00; 17:30-20:30; Miércoles
-    tarde: Cerrado: Domingos y Festivos: 09:00-13:30'
+opening_hours: Mo-Tu,Th-Sa 09:00-14:00,17:30-20:30 "Verano"; We 09:00-14:00 "Verano";
+    Su,PH 09:00-13:30 "Verano"
 website: ""

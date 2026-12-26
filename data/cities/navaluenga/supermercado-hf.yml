@@ -7,6 +7,5 @@ city: Navaluenga
 street: Plaza de España
 housenumber: "5"
 phone: +34 920 28 60 21
-opening_hours: 'Horario de Verano: Lunes a sábados:09:00-14:00; 17:30-20:30; Domingos
-    y Festivos: 09:00-13:30'
+opening_hours: Mo-Sa 09:00-14:00,17:30-20:30 "Verano"; Su,PH 09:00-13:30 "Verano"
 website: ""
